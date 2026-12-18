@@ -1,0 +1,10 @@
+# Credenciais de acesso
+
+.env*
+!.env.sample
+
+# Banco de dados SQLite criado
+
+*.db
+
+
